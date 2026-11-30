@@ -7,8 +7,8 @@
 <!-- <h3 align="left">Languages and Tools:</h3> -->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,nodejs,bun,nestjs,laravel,redis,docker,postman,git,github" />
-    [![My Skills](https://skillicons.dev/icons?i=java,kotlin,nodejs,figma&theme=light)](https://skillicons.dev)
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,nodejs,bun,nestjs,laravel,redis,docker,postman,git,github&theme=light" />
+    <!-- [![My Skills](https://skillicons.dev/icons?i=java,kotlin,nodejs,figma&theme=light)](https://skillicons.dev) -->
   </a>
 </p>
 <!-- <p align="left">
